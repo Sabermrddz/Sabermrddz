@@ -1,0 +1,14 @@
+{
+  "name": "profile-readme",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render": "node scripts/render-profile.mjs"
+  },
+  "devDependencies": {
+    "@fontsource/inter": "^6.0.0",
+    "@fontsource/jetbrains-mono": "^6.0.0",
+    "simple-icons": "^16.41.0",
+    "subset-font": "^2.10.0"
+  }
+}
