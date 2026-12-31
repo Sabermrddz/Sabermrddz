@@ -23,19 +23,19 @@
 <!--START-->
 <table align="center">
 <tr>
-<td align="center"><strong>🔥 1,207</strong><br><sub>Contributions · last year</sub></td>
-<td align="center"><strong>📦 16</strong><br><sub>Public repositories</sub></td>
+<td align="center"><strong>🔥 1,273</strong><br><sub>Contributions · last year</sub></td>
+<td align="center"><strong>📦 17</strong><br><sub>Public repositories</sub></td>
 <td align="center"><strong>⭐ 3</strong><br><sub>Total stars</sub></td>
 </tr>
 </table>
 
-<p align="center"><strong>Top languages</strong><br>Python · JavaScript · TypeScript</p>
+<p align="center"><strong>Top languages</strong><br>JavaScript · Python · TypeScript</p>
 
 ### 🕒 Recently updated
 
+- [Telegram-Cloud](https://github.com/Sabermrddz/Telegram-Cloud)
+- [Ai-chat-interface-kaggle](https://github.com/Sabermrddz/Ai-chat-interface-kaggle)
 - [probabilistic-medical-decision-support](https://github.com/Sabermrddz/probabilistic-medical-decision-support)
-- [predator-prey-simulation](https://github.com/Sabermrddz/predator-prey-simulation)
-- [BatnaShop360_G09_Airflow](https://github.com/Sabermrddz/BatnaShop360_G09_Airflow)
 <!--END-->
 
 ## Contact
